@@ -14,6 +14,6 @@ variable {n : Type*} [DecidableEq n] {A : Finset (Finset n)}
 namespace BigOSpeedrun.UnionClosed
 
 abbrev IsUnionClosed (A : Finset (Finset n)) : Prop :=
-  ∀ᵉ (X ∈ A) (Y ∈ A), X ∪ Y ∈ A
+  ∀ᵉ (X ∈ A) (Y ∈ A), X ∪ Y ∈ A ∧ X ∪ Y ∈ A
 
 end BigOSpeedrun.UnionClosed
